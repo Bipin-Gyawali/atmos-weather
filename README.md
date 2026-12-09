@@ -41,7 +41,6 @@ API Documentation:
 No API key is required for the standard Open-Meteo API endpoints used in this project.
 
 atmos-weather/
-│
 ├── public/
 │   ├── favicon.svg
 │   └── icons.svg
