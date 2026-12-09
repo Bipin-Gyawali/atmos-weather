@@ -40,37 +40,33 @@ API Documentation:
 - Open-Meteo Weather Forecast API
 No API key is required for the standard Open-Meteo API endpoints used in this project.
 
+## 📁 Project Structure
+
+```text
 atmos-weather/
 ├── public/
 │   ├── favicon.svg
 │   └── icons.svg
-│
 ├── src/
 │   ├── assets/
 │   │   ├── hero.png
 │   │   ├── react.svg
 │   │   └── vite.svg
-│   │
 │   ├── components/
 │   │   └── Navbar.jsx
-│   │
 │   ├── hooks/
 │   │   ├── useLocalStorage.js
 │   │   └── useWeather.js
-│   │
 │   ├── pages/
 │   │   ├── Home.jsx
 │   │   ├── About.jsx
 │   │   └── Contact.jsx
-│   │
 │   ├── services/
 │   │   └── weatherService.js
-│   │
 │   ├── App.jsx
 │   ├── App.css
 │   ├── index.css
 │   └── main.jsx
-│
 ├── .gitignore
 ├── eslint.config.js
 ├── index.html
@@ -78,6 +74,7 @@ atmos-weather/
 ├── package-lock.json
 ├── vite.config.js
 └── README.md
+```
 
 
 Installation and Setup
