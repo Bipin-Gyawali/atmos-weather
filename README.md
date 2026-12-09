@@ -1,50 +1,63 @@
-Atmos – Weather Application
-Atmos is a responsive, multi-page weather application developed using React. It allows users to check current weather conditions in different cities around the world. The application provides temperature, humidity, wind speed, sunrise, sunset, and other weather information through third-party weather APIs.
-Features
-- Live Weather Information: Automatically displays current weather for Kathmandu when the application starts.
-- Multiple Cities: Allows users to select from seven global cities: Kathmandu, London, New York, Tokyo, Sydney, Paris, and Dubai.
-- Temperature Conversion: Switch between Celsius and Fahrenheit.
-- Dark and Light Themes: Change the application's appearance.
-- Saved Preferences: Uses browser Local Storage to remember the selected temperature unit and theme.
+🌤️ Atmos – Weather Application
+Atmos is a responsive, multi-page weather application developed using React. It allows users to explore current weather conditions in different cities around the world through a simple and user-friendly interface.
+
+The application retrieves live weather information using the Open-Meteo API and provides useful features such as temperature conversion, theme switching, and saved user preferences.
+✨ Features
+- Live Weather Updates: Automatically fetches current weather information for Kathmandu when the application loads.
+- Multiple Cities: Allows users to check weather conditions in seven global cities: Kathmandu, London, New York, Tokyo, Sydney, Paris, and Dubai.
+- Temperature Conversion: Switch between Celsius (°C) and Fahrenheit (°F).
+- Dark and Light Themes: Allows users to choose between two appearance modes.
+- Saved Preferences: Stores selected temperature units and theme preferences using browser Local Storage.
 - Multiple Pages: Includes Home, About, and Contact pages.
-- Responsive Design: Supports desktop, tablet, and mobile devices.
+- Responsive Design: Adapts to desktop, tablet, and mobile screens.
 - Weather Details: Displays temperature, feels-like temperature, humidity, wind speed, sunrise, and sunset.
-Technologies Used
-Technology	Purpose
-React	Building the user interface using reusable components.
-React Router DOM	Navigating between different pages without reloading the website.
-JavaScript	Implementing application logic and handling weather data.
-CSS	Styling the application and creating responsive layouts.
-Lucide React	Providing icons throughout the application.
-Open-Meteo API	Retrieving geographical coordinates and current weather information.
-Local Storage	Saving user preferences in the browser.
-Vite	Providing the development environment and building the application.
-
-
-Weather API
-Atmos uses the free Open-Meteo API to retrieve weather information.
+- Contact Form: Provides a form where users can enter their name, email address, and message.
+🛠️ Technologies Used
+- React: Builds the user interface using reusable components.
+- JavaScript: Handles application logic and weather data.
+- React Router DOM: Enables navigation between different application pages.
+- CSS: Provides styling and responsive layouts.
+- Lucide React: Provides icons throughout the application.
+- Open-Meteo API: Retrieves geographical coordinates and current weather information.
+- Local Storage: Saves user preferences in the browser.
+- Vite: Provides the development environment and production build process.
+🌍 Weather API
+Atmos uses the free Open-Meteo API to retrieve geographical information and current weather conditions.
 
 Two API services are used:
-1. Geocoding API: Searches for a selected city and retrieves its geographical coordinates (latitude and longitude).
-2. Forecast API: Uses those coordinates to retrieve current weather conditions, including temperature, humidity, apparent temperature, wind speed, sunrise, and sunset.
-Official API documentation:
-- Geocoding API: https://open-meteo.com/en/docs/geocoding-api
-- Weather Forecast API: https://open-meteo.com/en/docs
+1. Geocoding API
+The Geocoding API searches for a selected city and retrieves its geographical coordinates, including latitude and longitude.
+2. Weather Forecast API
+The Weather Forecast API uses the geographical coordinates to retrieve current weather information, including:
+- Temperature
+- Apparent temperature
+- Relative humidity
+- Wind speed
+- Weather conditions
+- Sunrise and sunset times
+API Documentation:
+- Open-Meteo Geocoding API
+- Open-Meteo Weather Forecast API
 No API key is required for the standard Open-Meteo API endpoints used in this project.
-Project Structure
+
 atmos-weather/
 │
 ├── public/
+│   ├── favicon.svg
+│   └── icons.svg
 │
 ├── src/
 │   ├── assets/
+│   │   ├── hero.png
+│   │   ├── react.svg
+│   │   └── vite.svg
 │   │
 │   ├── components/
 │   │   └── Navbar.jsx
 │   │
 │   ├── hooks/
-│   │   ├── useWeather.js
-│   │   └── useLocalStorage.js
+│   │   ├── useLocalStorage.js
+│   │   └── useWeather.js
 │   │
 │   ├── pages/
 │   │   ├── Home.jsx
@@ -59,44 +72,51 @@ atmos-weather/
 │   ├── index.css
 │   └── main.jsx
 │
+├── .gitignore
+├── eslint.config.js
 ├── index.html
 ├── package.json
+├── package-lock.json
+├── vite.config.js
 └── README.md
 
+
 Installation and Setup
-Follow these steps to run the application locally.
-1. Install Node.js
-Make sure Node.js and npm are installed on your computer.
+Follow these steps to run Atmos on your local computer.
+Prerequisites
+Make sure you have installed:
+- Node.js
+- npm (included with Node.js)
+- Git
+1. Clone the Repository
+Open your terminal and run:
+git clone https://github.com/Bipin-Gyawali/atmos-weather.git
 
-Check their versions using:
-node -v
-npm -v
-
-2. Clone the Repository
-git clone <your-github-repository-url>
-
-3. Navigate to the Project Directory
+2. Navigate to the Project Directory
 cd atmos-weather
 
-4. Install Dependencies
+3. Install Dependencies
 npm install
 
-5. Start the Development Server
+4. Start the Development Server
 npm run dev
 
-Open the local URL displayed in the terminal, usually:
-http://localhost:5173/
+Open the local URL displayed in your terminal, usually:
+Example: http://localhost:5173/
 
-Environment Variables
-This project does not require any environment variables or API keys because it uses the standard free Open-Meteo API endpoints.
-Building for Production
-To create a production build, run:
+⚙️ Environment Variables
+This project does not require environment variables or API keys because it uses the standard free Open-Meteo API endpoints.
+📦 Production Build
+To create an optimized production build, run:
 npm run build
 
 To preview the production build locally, run:
 npm run preview
 
-Author
-Developed as a React practical project to demonstrate multi-page routing, API integration, React hooks, Local Storage, and responsive web design.
+The generated production files are stored in the dist directory.
+👨‍💻 Author
+Bipin Gyawali
 
 Project Name: Atmos – Weather Application
+
+GitHub Repository: https://github.com/Bipin-Gyawali/atmos-weather
